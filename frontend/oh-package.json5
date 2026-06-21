@@ -1,0 +1,13 @@
+{
+  "modelVersion": "6.0.1",
+  "name": "anti-fraud-platform",
+  "version": "1.0.0",
+  "description": "反诈宣传平台",
+  "main": "",
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.18"
+  }
+}

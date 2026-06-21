@@ -1,0 +1,59 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+spring:
+  profiles:
+    active: dev
+  application:
+    name: anti-fraud-platform
+
+  # 数据源配置
+  datasource:
+    url: jdbc:mysql://localhost:3306/anti_fraud?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: ${DB_PASSWORD:root}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      minimum-idle: 5
+      maximum-pool-size: 20
+      idle-timeout: 30000
+      max-lifetime: 1800000
+      connection-timeout: 30000
+
+  # JPA配置
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+# JWT配置
+jwt:
+  secret: ${JWT_SECRET:your-jwt-secret-key-at-least-32-chars-long-here}
+  expiration: 86400000  # 24小时
+  header: Authorization
+  prefix: "Bearer "
+
+# DeepSeek API配置
+deepseek:
+  api-key: ${DEEPSEEK_API_KEY:your-api-key-here}
+  api-url: https://api.deepseek.com/v1/chat/completions
+  model: deepseek-v4-flash
+  max-tokens: 2048
+  temperature: 0.7
+
+# 日志配置
+logging:
+  level:
+    com.antifraud: DEBUG
+    org.springframework.security: DEBUG
+
+# 文件上传配置
+upload:
+  path: ./uploads/
+  url-prefix: http://localhost:8080/api/uploads/

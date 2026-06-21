@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "反诈宣传平台主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "反诈宣传平台"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "反诈宣传平台"
+    }
+  ]
+}

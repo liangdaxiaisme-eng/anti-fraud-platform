@@ -1,0 +1,436 @@
+"D:\Program Files\Huawei\DevEco Studio\tools\node\node.exe" "D:\Program Files\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.js" --mode module -p module=entry@default -p product=default -p requiredDeviceType=phone assembleHap --analyze=normal --parallel --incremental --daemon
+> hvigor Finished :entry:default@PreBuild... after 298 ms 
+> hvigor Finished :entry:default@CreateModuleInfo... after 2 ms 
+> hvigor Finished :entry:default@GenerateMetadata... after 4 ms 
+> hvigor Finished :entry:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :entry:default@MergeProfile... after 8 ms 
+> hvigor Finished :entry:default@CreateBuildProfile... after 4 ms 
+> hvigor Finished :entry:default@PreCheckSyscap... after 1 ms 
+> hvigor Finished :entry:default@GeneratePkgContextInfo... after 10 ms 
+> hvigor Finished :entry:default@ProcessIntegratedHsp... after 2 ms 
+> hvigor Finished :entry:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :entry:default@MakePackInfo... after 5 ms 
+> hvigor Finished :entry:default@SyscapTransform... after 17 ms 
+> hvigor Finished :entry:default@ProcessProfile... after 245 ms 
+> hvigor Finished :entry:default@ProcessRouterMap... after 4 ms 
+> hvigor Finished :entry:default@ProcessShareConfig... after 4 ms 
+> hvigor Finished :entry:default@ProcessStartupConfig... after 2 ms 
+> hvigor Finished :entry:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :entry:default@ProcessResource... after 6 ms 
+> hvigor Finished :entry:default@GenerateLoaderJson... after 12 ms 
+> hvigor Finished :entry:default@ProcessLibs... after 11 ms 
+> hvigor Finished :entry:default@CompileResource... after 471 ms 
+> hvigor UP-TO-DATE :entry:default@DoNativeStrip...  
+> hvigor Finished :entry:default@BuildJS... after 7 ms 
+> hvigor Finished :entry:default@CacheNativeLibs... after 16 ms 
+> hvigor ERROR: Failed :entry:default@CompileArkTS... 
+> hvigor WARN: 
+1 WARN: ArkTS:WARN: For details about ArkTS syntax errors, see FAQs
+2 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/HomePage.ets:111:18
+ The 'clip' API is supported since SDK version 12. However, the current compatible SDK version is 4.0.0(10).
+
+3 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/HomePage.ets:172:26
+ 'pushUrl' has been deprecated.
+
+4 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/CategoryPage.ets:105:22
+ 'pushUrl' has been deprecated.
+
+5 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MinePage.ets:24:57
+ 'getContext' has been deprecated.
+
+6 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MinePage.ets:35:23
+ Function may throw exceptions. Special handling is required.
+
+7 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MinePage.ets:35:55
+ 'getContext' has been deprecated.
+
+8 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MinePage.ets:36:11
+ Function may throw exceptions. Special handling is required.
+
+9 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MinePage.ets:37:11
+ Function may throw exceptions. Special handling is required.
+
+10 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MinePage.ets:40:5
+ Function may throw exceptions. Special handling is required.
+
+11 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MinePage.ets:40:12
+ 'replaceUrl' has been deprecated.
+
+12 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MinePage.ets:69:46
+ 'pushUrl' has been deprecated.
+
+13 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MinePage.ets:92:44
+ 'pushUrl' has been deprecated.
+
+14 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MinePage.ets:94:44
+ 'pushUrl' has been deprecated.
+
+15 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MinePage.ets:98:46
+ 'pushUrl' has been deprecated.
+
+16 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/LoginPage.ets:40:61
+ 'getContext' has been deprecated.
+
+17 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/LoginPage.ets:44:18
+ 'replaceUrl' has been deprecated.
+
+18 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/LoginPage.ets:123:35
+ 'pushUrl' has been deprecated.
+
+19 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/RegisterPage.ets:55:18
+ 'back' has been deprecated.
+
+20 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/RegisterPage.ets:72:79
+ 'back' has been deprecated.
+
+21 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentList.ets:24:25
+ 'getParams' has been deprecated.
+
+22 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentList.ets:63:33
+ 'back' has been deprecated.
+
+23 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentDetail.ets:13:25
+ 'getParams' has been deprecated.
+
+24 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentDetail.ets:46:33
+ 'back' has been deprecated.
+
+25 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/SubmitFeedback.ets:17:25
+ Function may throw exceptions. Special handling is required.
+
+26 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/SubmitFeedback.ets:17:57
+ 'getContext' has been deprecated.
+
+27 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/SubmitFeedback.ets:18:19
+ Function may throw exceptions. Special handling is required.
+
+28 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MyFeedback.ets:21:57
+ 'getContext' has been deprecated.
+
+29 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MyFeedback.ets:48:81
+ 'back' has been deprecated.
+
+30 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/MyFeedback.ets:54:33
+ 'pushUrl' has been deprecated.
+
+31 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AiHistory.ets:25:57
+ 'getContext' has been deprecated.
+
+32 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AiHistory.ets:29:16
+ 'replaceUrl' has been deprecated.
+
+33 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AiHistory.ets:68:33
+ 'back' has been deprecated.
+
+34 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminDashboard.ets:15:33
+ 'back' has been deprecated.
+
+35 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminDashboard.ets:63:84
+ 'pushUrl' has been deprecated.
+
+36 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminDashboard.ets:66:84
+ 'pushUrl' has been deprecated.
+
+37 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminDashboard.ets:69:84
+ 'pushUrl' has been deprecated.
+
+38 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminDashboard.ets:72:84
+ 'pushUrl' has been deprecated.
+
+39 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminDashboard.ets:99:20
+ 'showToast' has been deprecated.
+
+40 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentList.ets:29:57
+ 'getContext' has been deprecated.
+
+41 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentList.ets:61:57
+ 'getContext' has been deprecated.
+
+42 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentList.ets:89:20
+ 'showToast' has been deprecated.
+
+43 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentList.ets:101:35
+ 'back' has been deprecated.
+
+44 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentList.ets:117:20
+ 'pushUrl' has been deprecated.
+
+45 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminCategoryList.ets:33:57
+ 'getContext' has been deprecated.
+
+46 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminCategoryList.ets:58:24
+ 'showToast' has been deprecated.
+
+47 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminCategoryList.ets:65:81
+ 'back' has been deprecated.
+
+48 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminUserList.ets:29:57
+ 'getContext' has been deprecated.
+
+49 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminUserList.ets:59:24
+ 'showToast' has been deprecated.
+
+50 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminUserList.ets:66:81
+ 'back' has been deprecated.
+
+51 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminFeedbackList.ets:28:57
+ 'getContext' has been deprecated.
+
+52 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminFeedbackList.ets:58:24
+ 'showToast' has been deprecated.
+
+53 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminFeedbackList.ets:65:81
+ 'back' has been deprecated.
+
+54 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:36:25
+ 'getParams' has been deprecated.
+
+55 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:130:18
+ 'back' has been deprecated.
+
+56 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:144:24
+ 'showToast' has been deprecated.
+
+57 WARN: ArkTS:WARN File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:152:81
+ 'back' has been deprecated.
+
+> hvigor ERROR: Unterminated string constant (Note that you need plugins to import files that are not JavaScript)
+D:\hongmeng\xianyujiedan\1.aifanzha\anti-fraud-platform\frontend\entry\src\main\ets\pages\ContentList.ets:109
+1 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/SubmitFeedback.ets:22:17
+
+
+2 ERROR: 10605071 ArkTS Compiler Error
+Error Message: The comma operator "," is supported only in "for" loops (arkts-no-comma-outside-loops) At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:120:20
+
+
+3 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated string literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminCategoryList.ets:87:96
+
+
+4 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ',' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminCategoryList.ets:88:19
+
+
+5 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated template literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminCategoryList.ets:108:2
+
+
+6 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ']' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:113:43
+
+
+7 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ';' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:37
+
+
+8 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unexpected keyword or identifier. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:44
+
+
+9 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ';' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:56
+
+
+10 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ';' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:68
+
+
+11 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ';' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:72
+
+
+12 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ';' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:88
+
+
+13 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated string literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:118
+
+
+14 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ';' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:121:23
+
+
+15 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated string literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentList.ets:149:50
+
+
+16 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ',' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentList.ets:152:21
+
+
+17 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated template literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentList.ets:194:2
+
+
+18 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated string literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminFeedbackList.ets:100:98
+
+
+19 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ',' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminFeedbackList.ets:102:17
+
+
+20 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated template literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminFeedbackList.ets:126:2
+
+
+21 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated string literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminUserList.ets:96:161
+
+
+22 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ',' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminUserList.ets:97:21
+
+
+23 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated template literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminUserList.ets:119:2
+
+
+24 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated string literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentDetail.ets:90:42
+
+
+25 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ',' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentDetail.ets:92:19
+
+
+26 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated template literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentDetail.ets:133:2
+
+
+27 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated string literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentList.ets:113:50
+
+
+28 ERROR: 10505001 ArkTS Compiler Error
+Error Message: ',' expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentList.ets:116:21
+
+
+29 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated template literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentList.ets:153:2
+
+
+30 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property assignment expected. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/SubmitFeedback.ets:22:55
+
+
+31 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Unterminated template literal. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/SubmitFeedback.ets:83:2
+
+
+32 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'borderRadius' does not exist on type '"#F0F5FF`)"'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentList.ets:114:24
+
+
+33 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Expected 1 arguments, but got 2. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentList.ets:116:21
+
+
+34 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Expected 1 arguments, but got 2. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/ContentDetail.ets:92:19
+
+
+35 ERROR: 10505001 ArkTS Compiler Error
+Error Message: This expression is not callable.
+  Type '{ Authorization: string; }' has no call signatures. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/SubmitFeedback.ets:22:17
+
+
+36 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'padding' does not exist on type '"#E6F7FF`)"'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentList.ets:150:24
+
+
+37 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Expected 1 arguments, but got 2. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentList.ets:152:21
+
+
+38 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Expected 1 arguments, but got 2. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminCategoryList.ets:88:19
+
+
+39 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot redeclare block-scoped variable 'response'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:48:11
+
+
+40 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot redeclare block-scoped variable 'response'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:124:11
+
+
+41 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'loadCategories' does not exist on type 'AdminContentEditPage'. Did you mean 'categories'? At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:42:10
+
+
+42 ERROR: 10505001 ArkTS Compiler Error
+Error Message: The left-hand side of an arithmetic operation must be of type 'any', 'number', 'bigint' or an enum type. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:54:20
+
+
+43 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'admin'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:113:28
+
+
+44 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'content'. Did you mean the instance member 'this.content'? At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:113:34
+
+
+45 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:113:42
+
+
+46 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'Bearer'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:37
+
+
+47 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:44
+
+
+48 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'token'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:46
+
+
+49 ERROR: 10505001 ArkTS Compiler Error
+Error Message: 'Content' only refers to a type, but is being used as a value here. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:56
+
+
+50 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'Type'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:64
+
+
+51 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'application'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:72
+
+
+52 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'json'. Did you mean 'JSON'? At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:119:84
+
+
+53 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'body'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:120:35
+
+
+54 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'connectTimeout'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:121:9
+
+
+55 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'url'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:124:48
+
+
+56 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'options'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:124:53
+
+
+57 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'save' does not exist on type 'AdminContentEditPage'. At File: D:/hongmeng/xianyujiedan/1.aifanzha/anti-fraud-platform/frontend/entry/src/main/ets/pages/AdminContentEdit.ets:246:33
+
+
+COMPILE RESULT:FAIL {ERROR:58 WARN:57}
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+> hvigor ERROR: BUILD FAILED in 11 s 5 ms 
+
+Process finished with exit code -1

@@ -1,0 +1,19 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/LoginPage",
+    "pages/RegisterPage",
+    "pages/ContentList",
+    "pages/ContentDetail",
+    "pages/SubmitFeedback",
+    "pages/MyFeedback",
+    "pages/AiHistory",
+    "pages/AdminDashboard",
+    "pages/AdminContentList",
+    "pages/AdminCategoryList",
+    "pages/AdminUserList",
+    "pages/AdminFeedbackList",
+    "pages/AdminKnowledgeList",
+    "pages/AdminContentEdit"
+  ]
+}
